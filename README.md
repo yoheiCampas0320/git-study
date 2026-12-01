@@ -1,2 +1,2 @@
-GitHunbで編集した内容
+GitHunbで内容
 # git-study
