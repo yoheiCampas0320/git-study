@@ -1,2 +1,2 @@
-GitHunbで内容
+ローカルで編集
 # git-study
